@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Display</title>
+    <style>
+      #google {
+        border: none;
+        font-size: 14px;
+        padding: 12px 12px 12px 12px;
+        width: 500px;
+        border-radius: 20px;
+        box-shadow: 1px 1px 2px 2px rgb(0, 0, 0, 0.1);
+        margin-top: 2px;
+      }
+      .sign-up {
+        background-color: #1a73e8;
+        color: white;
+        border: none;
+        padding: 10px;
+        width: 246px;
+        border-radius: 5px;
+        font-size: 16px;
+        margin-top: 10px;
+        cursor: pointer;
+      }
+      .sign-up-form {
+        margin-top: 20px;
+        border: 1px solid gray;
+        padding: 10px;
+        width: fit-content;
+        border-radius: 5px;
+        font-family: arial;
+      }
+      .uber {
+        background-color: rgb(0, 0, 0);
+        color: rgb(255, 255, 255);
+        border: none;
+        padding: 15px;
+        cursor: pointer;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        transition: opacity 0.3s;
+      }
+      .uber:hover {
+        opacity: 0.8;
+      }
+    </style>
+  </head>
+  <body>
+    <input type="text" placeholder="Name" style="display: block" />
+    <input type="text" placeholder="Email" style="display: block" />
+
+    <p style="width: 200px; display: inline-block; vertical-align: middle">
+      Thanks for chatting with our customer support. Would you like to take our
+      quick survey?
+    </p>
+    <button>Yes</button> <button>No</button>
+    <div style="text-align: center">
+      <img src="../Images/google-Logo-17.jpg" alt="Google Logo" />
+    </div>
+    <div style="text-align: center">
+      <input
+        type="text"
+        placeholder="Search Google or type a URL"
+        id="google"
+      />
+    </div>
+    <div style="text-align: center">
+      <button
+        style="
+          background-color: rgb(235, 235, 235);
+          padding: 10px 16px 10px 16px;
+          color: black;
+          border: none;
+          margin: 30px 5px 10px 5px;
+        "
+      >
+        Google Search
+      </button>
+      <button
+        style="
+          background-color: rgb(235, 235, 235);
+          padding: 10px 16px 10px 16px;
+          color: black;
+          border: none;
+        "
+      >
+        I'm Feeling Lucky
+      </button>
+    </div>
+    <div class="sign-up-form">
+      <input
+        type="text"
+        placeholder="Surname"
+        style="
+          display: inline-block;
+          width: 100px;
+          margin-right: 1px;
+          border: 1px solid lightgray;
+          border-radius: 5px;
+          padding: 10px;
+        "
+      />
+      <input
+        type="text"
+        placeholder="First Name"
+        style="
+          display: inline-block;
+          width: 100px;
+          border: 1px solid lightgray;
+          border-radius: 5px;
+          padding: 10px;
+        "
+      />
+      <input
+        type="text"
+        placeholder="Email"
+        style="
+          display: block;
+          width: 226px;
+          margin-top: 10px;
+          border: 1px solid lightgray;
+          border-radius: 5px;
+          padding: 10px;
+        "
+      />
+      <button class="sign-up">Sign Up</button>
+    </div>
+
+    <div class="sign-up-form">
+      <p style="font-size: 30px; font-weight: bold; margin-top: 0px">
+        Request a ride now
+      </p>
+      <input
+        type="text"
+        placeholder="Enter pickup location"
+        style="
+          display: block;
+          border: none;
+          padding: 10px;
+          background-color: lightgray;
+          margin-bottom: 10px;
+          width: 300px;
+        "
+      />
+      <input
+        type="text"
+        placeholder="Enter destination"
+        style="
+          display: block;
+          border: none;
+          padding: 10px;
+          background-color: lightgray;
+          margin-bottom: 10px;
+          width: 300px;
+        "
+      />
+      <button class="uber" style="margin-right: 10px">Request now</button>
+      <button class="uber" style="background-color: lightgray; color: black">
+        Schedule for later
+      </button>
+    </div>
+  </body>
+</html>

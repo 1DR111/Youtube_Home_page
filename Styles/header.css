@@ -1,0 +1,141 @@
+.header {
+  padding: 4px 0 4px 0;
+  display: flex;
+  flex-direction: row;
+  height: 50px;
+  justify-content: space-between;
+  background-color: white;
+  position: fixed;
+  top: 0px;
+  left: 0px;
+  right: 0px;
+  border-bottom: 1px solid rgb(220, 220, 220);
+  z-index: 50;
+}
+
+.left-section {
+  width: 300px;
+  display: flex;
+  align-items: center;
+  margin-right: 40px;
+}
+.hamburger-menu {
+  height: 25px;
+  margin-left: 22px;
+}
+.youtube-logo {
+  height: 20px;
+  margin-left: 24px;
+}
+.middle-section {
+  width: 500px;
+  display: flex;
+  align-items: center;
+  margin-right: 50px;
+}
+.search-bar {
+  flex: 1;
+  width: 0;
+  background-color: white;
+  border: 1px solid lightgray;
+  font-size: 16px;
+  height: 40px;
+  padding-left: 10px;
+}
+.search-button {
+  background-color: rgb(241, 241, 241);
+  border: 1px solid lightgray;
+  height: 44px;
+  width: 65px;
+  cursor: pointer;
+}
+.search-button:hover {
+  filter: brightness(97%);
+}
+
+.search {
+  height: 25px;
+}
+.voice-search-icon-container,
+.search-button,
+.create-icon-container,
+.apps-icon-container,
+.notification-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  position: relative;
+  white-space: nowrap;
+}
+.search-button .tooltip,
+.voice-search-icon-container .tooltip,
+.create-icon-container .tooltip,
+.apps-icon-container .tooltip,
+.notification-container .tooltip {
+  visibility: hidden;
+  background-color: gray;
+  color: rgb(255, 255, 255);
+  border-radius: 2px;
+  padding: 8px 10px 8px 10px;
+  position: absolute;
+  z-index: 1;
+  bottom: -40px;
+  font: 12px roboto, Arial;
+  transition: visibility 0.2s;
+}
+.search-button:hover .tooltip,
+.voice-search-icon-container:hover .tooltip,
+.create-icon-container:hover .tooltip,
+.apps-icon-container:hover .tooltip,
+.notification-container:hover .tooltip {
+  visibility: visible;
+}
+.voice-search-icon {
+  height: 25px;
+  margin-left: 15px;
+  cursor: pointer;
+  background-color: rgb(246, 245, 245);
+  border-radius: 50%;
+  padding: 10px;
+}
+
+.right-section {
+  width: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-right: 20px;
+  flex-shrink: 0;
+}
+.upload-icon {
+  height: 25px;
+  cursor: pointer;
+}
+.apps-icon {
+  height: 25px;
+  cursor: pointer;
+}
+.notifications {
+  height: 25px;
+  cursor: pointer;
+}
+.notification-container {
+  position: relative;
+}
+.notification-count {
+  background-color: rgb(202, 0, 0);
+  color: white;
+  font: 10px roboto;
+  padding: 2px 5px 2px 5px;
+  border-radius: 50%;
+  position: absolute;
+  top: -2px;
+  right: -4px;
+}
+.profile-picture {
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+}

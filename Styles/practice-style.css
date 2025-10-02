@@ -1,0 +1,34 @@
+body {
+  background-color: rgb(22, 0, 52);
+  color: white;
+  font-family: aptos, sans-serif;
+  text-align: center;
+}
+h1 {
+  color: rgb(207, 85, 207);
+  font-size: 3em;
+  margin-bottom: 20px;
+}
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+.box {
+  background-color: rgb(75, 0, 130);
+  border: 2px solid rgb(207, 85, 207);
+  border-radius: 10px;
+  padding: 20px;
+  font-size: 1.5em;
+  transition: transform 0.3s, background-color 0.3s;
+  hover {
+    background-color: rgb(207, 85, 207);
+    color: rgb(107, 99, 118);
+    transform: scale(1.05);
+  }
+}
+ul {
+  text-align: left;
+}

@@ -1,0 +1,51 @@
+a {
+  color: rgb(0, 113, 113);
+  text-underline-offset: none;
+}
+a:hover {
+  color: chocolate;
+}
+#description {
+  font-size: 30px;
+  font-weight: bolder;
+}
+.cart {
+  background-color: rgb(255, 216, 20);
+  color: black;
+  border: none;
+  height: 35px;
+  width: 150px;
+  cursor: pointer;
+  border-radius: 17px;
+  margin-top: 10px;
+  margin-right: 10px;
+  transition: filter 0.3s;
+}
+.cart:hover {
+  filter: brightness(95%);
+}
+.cart:active {
+  opacity: 0.4;
+}
+.buy {
+  background-color: rgb(255, 164, 28);
+  color: rgb(0, 0, 0);
+  border: none;
+  height: 35px;
+  width: 150px;
+  cursor: pointer;
+  margin-top: 10px;
+  border-radius: 17px;
+  transition: filter 0.3s;
+}
+.buy:hover {
+  filter: brightness(95%);
+}
+.buy:active {
+  opacity: 0.4;
+}
+.price-availability {
+  color: rgb(0, 118, 0);
+  font-weight: bold;
+  font-size: 18px;
+}

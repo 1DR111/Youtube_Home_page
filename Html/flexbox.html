@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flex Box</title>
+  </head>
+  <body>
+    <div style="display: flex; flex-direction: row">
+      <div style="width: 200px; background-color: lightblue">200px</div>
+      <div style="width: 200px; background-color: lightpink">75px</div>
+    </div>
+
+    <div style="display: flex; flex-direction: row">
+      <div style="width: 50px; background-color: lightblue">item1</div>
+      <div style="flex: 1; background-color: lightpink">item3</div>
+      <div style="width: 75px; background-color: lightblue">item3</div>
+    </div>
+
+    <div
+      style="display: flex; flex-direction: row; justify-content: space-between"
+    >
+      <div style="background-color: lightblue">item1</div>
+      <div style="background-color: lightpink">item3</div>
+      <div style="background-color: lightblue">item3</div>
+      <div style="background-color: lightpink">item4</div>
+    </div>
+
+    <div
+      style="
+        display: flex;
+        flex-direction: row;
+        border: solid 1px black;
+        justify-content: space-between;
+        height: 100px;
+        align-items: center;
+      "
+    >
+      <div style="background-color: lightblue">item1</div>
+      <div style="background-color: lightpink">item4</div>
+    </div>
+    <div
+      style="
+        display: flex;
+        flex-direction: row;
+        margin-top: 200px;
+        height: 100px;
+      "
+    >
+      <div
+        style="
+          width: 100px;
+          background-color: lightpink;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        "
+      >
+        item1
+      </div>
+      <div style="width: 200px; background-color: lightblue"></div>
+    </div>
+    <div
+      style="
+        margin-top: 200px;
+        height: 50px;
+        display: flex;
+        flex-direction: row;
+      "
+    >
+      <div style="width: 100px; background-color: lightpink"></div>
+      <div
+        style="
+          width: 200px;
+          background-color: lightblue;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+        "
+      >
+        <div>row1</div>
+        <div
+          style="
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+          "
+        >
+          row2
+          <div>row2</div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      style="
+        display: flex;
+        flex-direction: row;
+        border-radius: 20px;
+        margin-top: 30px;
+      "
+    >
+      <div style="width: 200px; background-color: lightgray">gray</div>
+      <div style="width: 300px">100px</div>
+    </div>
+  </body>
+</html>

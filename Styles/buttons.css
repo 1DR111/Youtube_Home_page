@@ -1,0 +1,212 @@
+.subscribe-button {
+  background-color: rgb(200, 0, 0);
+  color: white;
+  border: none;
+  border-radius: 1px;
+  cursor: pointer;
+  margin-right: 10px;
+  padding: 8px 15px 8px 15px;
+  transition: opacity 0.3s;
+}
+.subscribe-button:hover {
+  opacity: 0.7;
+}
+.subscribe-button:active {
+  opacity: 0.4;
+}
+.join-button {
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 187, 255);
+  border-color: rgb(41, 118, 211);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 1px;
+  padding: 7px 15px 7px 15px;
+  margin-right: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+.join-button:hover {
+  background-color: rgb(41, 118, 211);
+  color: white;
+}
+.join-button:active {
+  opacity: 0.6;
+}
+.tweet-button {
+  background-color: rgb(0, 149, 255);
+  color: white;
+  border: none;
+  padding: 8px 15px 8px 15px;
+  border-radius: 17px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 15;
+}
+.tweet-button:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.uber {
+  background-color: rgb(0, 0, 0);
+  color: rgb(255, 255, 255);
+  border: none;
+  height: 35px;
+  width: 120px;
+  cursor: pointer;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  transition: opacity 0.3s;
+}
+.uber:hover {
+  opacity: 0.8;
+}
+.Amazon {
+  background-color: rgb(255, 216, 20);
+  color: black;
+  border: none;
+  height: 35px;
+  width: 180px;
+  cursor: pointer;
+  border-radius: 17px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  transition: filter 0.3s;
+}
+.Amazon:hover {
+  filter: brightness(95%);
+}
+.GitHub {
+  background-color: rgb(46, 164, 79);
+  color: white;
+  border: none;
+  height: 35px;
+  width: 80px;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  transition: box-shadow 0.3s;
+}
+.GitHub:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.Bootstrap {
+  background-color: rgb(121, 82, 125);
+  color: white;
+  border: none;
+  height: 35px;
+  width: 100px;
+  cursor: pointer;
+  border-radius: 3px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  transition: filter 0.3s;
+}
+.Bootstrap:hover {
+  filter: brightness(90%);
+}
+#Download {
+  background-color: rgb(255, 255, 255);
+  color: rgb(108, 117, 125);
+  border-color: rgb(108, 117, 125);
+  height: 35px;
+  width: 100px;
+  cursor: pointer;
+  border-radius: 3px;
+  border-width: 1px;
+  border-style: solid;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  transition: background-color 0.3s, color 0.3s;
+}
+#Download:hover {
+  background-color: rgb(108, 117, 125);
+  color: white;
+}
+#LinkedIn {
+  background-color: rgb(10, 102, 194);
+  color: white;
+  border: none;
+  height: 35px;
+  width: 200px;
+  cursor: pointer;
+  font-style: bold;
+  border-radius: 17px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  transition: filter 0.3s;
+}
+#LinkedIn:hover {
+  filter: brightness(90%);
+}
+#save {
+  background-color: rgb(255, 255, 255);
+  color: rgb(10, 102, 194);
+  border-color: rgb(10, 102, 194);
+  height: 35px;
+  width: 70px;
+  cursor: pointer;
+  border-radius: 17px;
+  border-width: 1px;
+  border-style: solid;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+#save:hover {
+  border-width: 2px;
+  filter: brightness(95%);
+}
+.Navigation {
+  color: rgb(0, 0, 0);
+  cursor: pointer;
+  border-radius: 3px;
+  border-width: 1px;
+  margin-right: 10px;
+  margin-left: 5px;
+  margin-bottom: 10px;
+  padding: 8px 5px 8px 5px;
+}
+.page-number {
+  cursor: pointer;
+  margin-right: 5px;
+}
+#stretch {
+  background-color: rgb(0, 135, 29);
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  padding: 5px 10px 5px 10px;
+  transition: padding 0.3s;
+}
+#stretch:hover {
+  padding: 15px 30px 15px 30px;
+}
+#shadow {
+  background-color: rgb(0, 135, 29);
+  color: rgb(255, 255, 255);
+  border: none;
+  cursor: pointer;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  padding: 8px 15px 8px 15px;
+  box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.6);
+}
+#shadow:active {
+  box-shadow: none;
+  margin-top: 5px;
+  margin-left: 5px;
+}
+.numbers {
+  background-color: rgb(0, 135, 29);
+  color: rgb(255, 255, 255);
+  border: none;
+  cursor: pointer;
+  margin-right: 5px;
+  padding: 8px 15px 8px 15px;
+  transition: padding 0.15s;
+}
+.numbers:hover {
+  padding: 8px 25px 8px 25px;
+}
